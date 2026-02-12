@@ -1,0 +1,966 @@
+###  **What is Java?**
+
+Java is a developed by Sun Microsystems. It is platform-independent because of the Java Virtual Machine (JVM). versatile, platform-independent, object-oriented programming language. Java code is compiled into bytecode, which runs on the Java Virtual
+Machine (JVM), enabling 'Write Once, Run Anywhere' capability.
+
+
+
+
+###  **What are the features of Java?**
+
+* Platform Independent
+* Object-Oriented
+* Simple and Secure
+* Robust and Portable
+* Multithreaded
+* High Performance
+
+
+
+
+
+###  Basic Structure of Java Program
+A Java program must have a class. The entry point of any Java program is the main method.
+Example:
+public class HelloWorld {
+ public static void main(String[] args) {
+ System.out.println("Hello, World!");
+ }
+}
+
+
+
+
+### **What is the difference between JDK, JRE, and JVM?**
+
+* JDK (Java Development Kit)**: Used to develop Java applications.
+* JRE (Java Runtime Environment)**: Provides libraries to run Java applications.
+* JVM (Java Virtual Machine)**: Executes Java bytecode.
+
+
+
+
+### **Variables in Java**
+
+In Java, **variables** are containers used to store data values during program execution. Each variable has:
+
+* A **data type**
+* A **name**
+* A **scope** (which defines where it can be accessed)
+
+---
+
+### **Types of Variables in Java**
+
+#### **1. Local Variables**
+
+* Declared **inside methods, constructors, or blocks**
+* **Accessible only within** the method/block
+* **Not assigned default values**, must be initialized before use
+
+📌 **Example**:
+
+```java
+public void show() {
+    int age = 25; // Local variable
+    System.out.println(age);
+}
+```
+
+---
+
+#### **2. Instance Variables** 
+
+* Declared **inside a class but outside any method**
+* Belong to each **instance (object)** of the class
+* Have **default values** if not initialized (e.g., `0`, `null`, `false`)
+
+📌 **Example**:
+
+```java
+public class Person {
+    String name = "Prachi"; // Instance variable
+
+    public void display() {
+        System.out.println(name);
+    }
+}
+```
+
+---
+
+#### **3. Static Variables (Class Variables)**
+
+* Declared with the `static` keyword **inside a class but outside methods**
+* **Shared among all objects** of the class
+* Memory allocated **only once**
+
+📌 **Example**:
+
+```java
+public class Student {
+    static String college = "SCSMCOE"; // Static variable
+    String name; // Instance variable
+
+    Student(String name) {
+        this.name = name;
+    }
+
+    public void display() {
+        System.out.println(name + " from " + college);
+    }
+}
+```
+
+
+
+
+### 1. Primitive Data Types
+
+| Data Type | Size    | Description                          |
+| --------- | ------- | ------------------------------------ |
+| `byte`    | 1 byte  | Whole numbers from -128 to 127       |
+| `short`   | 2 bytes | Whole numbers from -32,768 to 32,767 |
+| `int`     | 4 bytes | Whole numbers from -2³¹ to 2³¹-1     |
+| `long`    | 8 bytes | Whole numbers with larger range      |
+| `float`   | 4 bytes | Decimal numbers with 6-7 digits      |
+| `double`  | 8 bytes | Decimal numbers with 15 digits       |
+| `char`    | 2 bytes | A single Unicode character           |
+| `boolean` | 1 bit   | Holds `true` or `false`              |
+
+
+### 2. Non-Primitive (Reference) Data Types
+These are not predefined by the language; they refer to objects:
+
+String – sequence of characters
+Array – a collection of elements of the same type
+Class – a blueprint to create objects
+
+
+
+
+
+
+### **5. Operators in Java**
+
+Operators in Java are special symbols that perform specific operations on one, two, or three operands and return a result. They are categorized as follows:
+
+#### **1. Arithmetic Operators**
+
+Used for basic mathematical operations:
+
+* `+` : Addition
+* `-` : Subtraction
+* `*` : Multiplication
+* `/` : Division
+* `%` : Modulus (remainder)
+
+📌 **Example**:
+
+```java
+int a = 10, b = 3;
+System.out.println(a + b); // 13
+System.out.println(a % b); // 1
+```
+
+---
+
+#### **2. Relational (Comparison) Operators**
+
+Used to compare two values:
+
+* `==` : Equal to
+* `!=` : Not equal to
+* `>`  : Greater than
+* `<`  : Less than
+* `>=` : Greater than or equal to
+* `<=` : Less than or equal to
+
+📌 **Example**:
+
+```java
+int x = 5, y = 8;
+System.out.println(x < y); // true
+```
+
+---
+
+#### **3. Logical Operators**
+
+Used to combine multiple conditions:
+
+* `&&` : Logical AND (true if both conditions are true)
+* `||` : Logical OR (true if at least one condition is true)
+* `!`  : Logical NOT (reverses the result)
+
+📌 **Example**:
+
+```java
+int age = 25;
+System.out.println(age > 18 && age < 60); // true
+System.out.println(!(age > 18)); // false
+```
+
+---
+
+#### **4. Assignment Operators**
+
+Used to assign values to variables:
+
+* `=`  : Assign
+* `+=` : Add and assign
+* `-=` : Subtract and assign
+* `*=` : Multiply and assign
+* `/=` : Divide and assign
+* `%=` : Modulus and assign
+
+📌 **Example**:
+
+```java
+int num = 10;
+num += 5; // num = num + 5 → 15
+```
+
+
+#### **5. Bitwise Operators**
+
+Operate on bits and perform bit-by-bit operations (used mostly with integer types):
+
+| Operator | Description        | Example (`a = 5`, `b = 3`) |     |         |
+| -------- | ------------------ | -------------------------- | --- | ------- |
+| `&`      | Bitwise AND        | `a & b` → `1`              |     |         |
+| \`       | \`                 | Bitwise OR                 | \`a | b`→`7\` |
+| `^`      | Bitwise XOR        | `a ^ b` → `6`              |     |         |
+| `~`      | Bitwise Complement | `~a` → `-6`                |     |         |
+| `<<`     | Left Shift         | `a << 1` → `10`            |     |         |
+| `>>`     | Right Shift        | `a >> 1` → `2`             |     |         |
+
+📌 **Explanation**:
+
+```java
+int a = 5; // 0101 in binary
+int b = 3; // 0011 in binary
+System.out.println(a & b); // 0001 → 1
+System.out.println(a | b); // 0111 → 7
+System.out.println(a ^ b); // 0110 → 6
+```
+
+---
+
+#### **6. Unary Operators**
+
+Work with a single operand:
+
+| Operator | Description          |
+| -------- | -------------------- |
+| `+`      | Unary plus           |
+| `-`      | Unary minus          |
+| `++`     | Increment (pre/post) |
+| `--`     | Decrement (pre/post) |
+| `!`      | Logical NOT          |
+
+📌 **Example**:
+
+```java
+int x = 10;
+System.out.println(++x); // Pre-increment: 11
+System.out.println(x--); // Post-decrement: prints 11, then x becomes 10
+```
+
+---
+
+#### **7. Ternary Operator (`?:`)**
+
+Used as a shorthand for if-else condition.
+**Syntax**:
+
+```java
+condition ? value_if_true : value_if_false;
+```
+
+📌 **Example**:
+
+```java
+int age = 20;
+String result = (age >= 18) ? "Adult" : "Minor";
+System.out.println(result); // Adult
+```
+
+
+
+
+---
+
+### **. Control Statements in Java**
+
+Control statements in Java **manage the flow of execution** in a program. They help in decision-making, looping, and branching.
+
+---
+
+### **Types of Control Statements**
+
+#### **1. Conditional Statements (Decision-making)**
+
+##### ✅ `if`, `else if`, `else`
+
+Used to execute code blocks based on conditions.
+
+📌 **Example**:
+
+```java
+int marks = 45;
+if (marks >= 40) {
+    System.out.println("Pass");
+} else {
+    System.out.println("Fail");
+}
+```
+
+---
+
+##### ✅ `switch`
+
+Used when you want to test a variable against multiple values.
+
+📌 **Example**:
+
+```java
+int day = 2;
+switch (day) {
+    case 1: System.out.println("Monday"); break;
+    case 2: System.out.println("Tuesday"); break;
+    default: System.out.println("Other Day");
+}
+```
+
+---
+
+### ** Looping Statements (Iteration)**
+
+Used to execute a block of code **multiple times**.
+
+---
+
+##### ✅ `for` loop
+
+Best when number of iterations is **known**.
+
+📌 **Example**:
+
+```java
+for (int i = 1; i <= 5; i++) {
+    System.out.println(i);
+}
+```
+
+---
+
+##### ✅ `while` loop
+
+Used when the condition is **checked before** execution.
+
+📌 **Example**:
+
+```java
+int i = 1;
+while (i <= 5) {
+    System.out.println(i);
+    i++;
+}
+```
+
+---
+
+##### ✅ `do-while` loop
+
+Executes **at least once**, even if the condition is false.
+
+📌 **Example**:
+
+```java
+int i = 1;
+do {
+    System.out.println(i);
+    i++;
+} while (i <= 5);
+```
+
+---
+
+
+### **What is the difference between `==` and `.equals()`?**
+
+* `==` checks reference (memory address) equality.
+* `.equals()` checks value/content equality.
+
+---
+
+
+
+### ** Object-Oriented Programming (OOP)**
+
+Java is based on the Object-Oriented Programming paradigm, which is built on 4 main principles: **Abstraction, Encapsulation, Inheritance, and Polymorphism**. Java programs are structured using **classes** and **objects**.
+
+#### 🔹 **Class**
+
+A blueprint or template for creating objects.
+
+#### 🔹 **Object**
+
+An instance of a class. It contains fields (variables) and methods (functions).
+
+#### 🔹 **Inheritance**
+
+One class (subclass) can inherit properties and methods from another class (superclass).
+
+#### 🔹 **Polymorphism**
+
+A concept where one thing behaves in many forms:
+
+* **Compile-time polymorphism** – Method Overloading
+* **Runtime polymorphism** – Method Overriding
+
+#### 🔹 **Abstraction**
+
+Hides implementation details and shows only essential features. Achieved using abstract classes or interfaces.
+
+#### 🔹 **Encapsulation**
+
+Wrapping data (variables) and code (methods) together. Achieved using access modifiers (`private`, `public`, etc.)
+
+---
+
+
+### **9. Constructors in Java**
+
+**Definition:**
+Constructors are special methods used to **initialize objects**. They are called automatically when an object is created.
+
+**Key Features:**
+
+* Same name as the class.
+* No return type (not even `void`).
+* Can be **default** (no parameters) or **parameterized** (with parameters).
+
+---
+
+### **Types of Constructors:**
+
+1. **Default Constructor**
+
+   * No parameters.
+   * Provided by Java if no other constructor is defined.
+
+   ```java
+   class Car {
+       Car() {
+           System.out.println("Default Car created");
+       }
+   }
+
+   public class Main {
+       public static void main(String[] args) {
+           Car myCar = new Car(); // Default constructor called
+       }
+   }
+   ```
+
+2. **Parameterized Constructor**
+
+   * Takes arguments to initialize object properties.
+
+   ```java
+   class Car {
+       String model;
+
+       // Parameterized constructor
+       Car(String model) {
+           this.model = model;
+           System.out.println(model + " created");
+       }
+   }
+
+   public class Main {
+       public static void main(String[] args) {
+           Car myCar = new Car("Toyota"); // Output: Toyota created
+       }
+   }
+   ```
+
+---
+
+### **Access Levels in Java**
+
+Access modifiers control the **visibility** or **accessibility** of classes, methods, and variables.
+
+| **Modifier** | **Accessible Within**          | **Description**                                                               |
+| ------------ | ------------------------------ | ----------------------------------------------------------------------------- |
+| `private`    | Only within the **same class** | Most restrictive. Used to hide internal data and ensure encapsulation.        |
+| *default*    | Within the **same package**    | No modifier written. Accessible to any class in the same package.             |
+| `protected`  | Same package + **subclasses**  | More open than default. Also accessible by subclasses in other packages.      |
+| `public`     | **Everywhere**                 | Least restrictive. Accessible from any other class, even outside the package. |
+
+---
+
+### ✅ **Example:**
+
+```java
+public class Example {
+    private int a = 1;         // Accessible only inside this class
+    int b = 2;                 // Default: Accessible within the package
+    protected int c = 3;       // Accessible within package and subclasses
+    public int d = 4;          // Accessible from anywhere
+}
+```
+
+Use `private` for encapsulation, `public` for open access, `protected` for inheritance-related design, and default when package-level access is sufficient.
+
+---
+### ✅ **Example in Java:**
+
+```java
+// Abstraction and Inheritance
+abstract class Animal {
+    abstract void sound(); // Abstract method
+}
+
+class Dog extends Animal {
+    // Method Overriding - Runtime Polymorphism
+    void sound() {
+        System.out.println("Dog barks");
+    }
+
+    // Method Overloading - Compile-time Polymorphism
+    void sound(String mood) {
+        System.out.println("Dog barks when " + mood);
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Animal myDog = new Dog(); // Polymorphism
+        myDog.sound();            // Output: Dog barks
+
+        Dog d = new Dog();
+        d.sound("angry");         // Output: Dog barks when angry
+    }
+}
+```
+
+---
+
+---
+
+### **10. Arrays in Java**
+
+**Definition:**
+Arrays are used to **store multiple values** of the same data type in a single variable.
+
+---
+
+### **Key Features:**
+
+* Fixed size (defined at creation).
+* Zero-based indexing (first element at index `0`).
+* Can store **primitive** types or **objects**.
+
+---
+
+### **Declaration and Initialization:**
+
+1. **Static Initialization (with values):**
+
+```java
+int[] numbers = {1, 2, 3};
+System.out.println(numbers[0]);  // Output: 1
+```
+
+2. **Dynamic Initialization (with size):**
+
+```java
+int[] marks = new int[5];  // array of size 5, default values = 0
+marks[0] = 90;
+System.out.println(marks[0]);  // Output: 90
+```
+
+---
+
+### **Looping through an Array:**
+
+```java
+for (int i = 0; i < numbers.length; i++) {
+    System.out.println(numbers[i]);
+}
+```
+
+Or use **enhanced for loop** (foreach):
+
+```java
+for (int num : numbers) {
+    System.out.println(num);
+}
+```
+
+---
+
+### **Multidimensional Array Example (2D):**
+
+```java
+int[][] matrix = {
+    {1, 2},
+    {3, 4}
+};
+System.out.println(matrix[0][1]);  // Output: 2
+```
+
+
+
+###  11. Strings in Java
+Definition:
+Strings in Java are objects that represent sequences of characters.
+They are immutable, meaning once created, their values cannot be changed.
+
+Declaration and Initialization:
+java
+Copy
+Edit
+String s = "Java";  // created using string literal
+String t = new String("Hello");  // created using constructor
+
+---
+
+### **13. Abstract Class & Interface**
+
+---
+
+### ✅ **Abstract Class**
+
+* A class that **cannot be instantiated** (i.e., you can't create objects directly).
+* Can have:
+
+  * **Abstract methods** (no body)
+  * **Concrete methods** (with body)
+* Used when you want to **partially implement** functionality and leave the rest for subclasses.
+
+**Syntax:**
+
+```java
+abstract class Animal {
+    abstract void makeSound(); // abstract method
+
+    void sleep() {             // concrete method
+        System.out.println("Sleeping...");
+    }
+}
+```
+
+**Usage Example:**
+
+```java
+class Dog extends Animal {
+    void makeSound() {
+        System.out.println("Bark");
+    }
+}
+```
+
+---
+
+### ✅ **Interface**
+
+* A contract that defines **what a class must do**, not **how**.
+* All methods are **public and abstract** by default (until Java 7).
+* Cannot have constructors & Only static and final fields 
+* From Java 8 onward, can include:
+
+  * **default methods** (with body)
+  * **static methods**
+* **Multiple inheritance** is supported via interfaces.
+
+**Syntax:**
+
+```java
+interface Drawable {
+    void draw(); // public abstract by default
+}
+```
+
+**Usage Example:**
+
+```java
+class Circle implements Drawable {
+    public void draw() {
+        System.out.println("Drawing circle");
+    }
+}
+```
+
+---
+
+### **12. Exception Handling in Java**
+
+**Definition:**
+Exception Handling is used to **handle runtime errors** and ensure that the program continues to execute smoothly without crashing.
+
+---
+
+### ✅ **Key Keywords:**
+
+| Keyword   | Description                                  |
+| --------- | -------------------------------------------- |
+| `try`     | Block of code that might throw an exception  |
+| `catch`   | Block that handles the exception             |
+| `finally` | Always executes, used for cleanup (optional) |
+| `throw`   | Used to manually throw an exception          |
+| `throws`  | Declares exceptions a method might throw     |
+
+---
+
+### ✅ **Example:**
+
+```java
+public class Main {
+    public static void main(String[] args) {
+        try {
+            int a = 5 / 0;  // This will throw ArithmeticException
+        } catch (ArithmeticException e) {
+            System.out.println("Error: " + e);  // Handles the exception
+        } finally {
+            System.out.println("This block always runs.");
+        }
+    }
+}
+```
+
+---
+
+
+### ✅ **Using `throw` and `throws`:**
+
+```java
+public class Test {
+    static void checkAge(int age) throws Exception {
+        if (age < 18) {
+            throw new Exception("Not eligible");
+        }
+    }
+
+    public static void main(String[] args) {
+        try {
+            checkAge(16);
+        } catch (Exception e) {
+            System.out.println("Caught: " + e.getMessage());
+        }
+    }
+}
+```
+
+---
+
+
+
+### **14. Collections Framework**
+
+**Purpose:**
+The Java Collections Framework is used to **store, retrieve, and manipulate groups of objects** efficiently.
+
+---
+
+### ✅ **Key Interfaces and Classes:**
+
+| Type | Interface | Implementation            | Features                   |
+| ---- | --------- | ------------------------- | -------------------------- |
+| List | `List`    | `ArrayList`, `LinkedList` | Ordered, allows duplicates |
+| Set  | `Set`     | `HashSet`, `TreeSet`      | Unordered, no duplicates   |
+| Map  | `Map`     | `HashMap`, `TreeMap`      | Key-value pairs            |
+
+---
+
+### ✅ **Example (List):**
+
+```java
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        List<String> list = new ArrayList<>();
+        list.add("Apple");
+        list.add("Banana");
+        System.out.println(list); // Output: [Apple, Banana]
+    }
+}
+```
+
+---
+
+### **15. Multithreading**
+
+**Definition:**
+Multithreading allows **concurrent execution** of two or more parts of a program for better performance.
+
+---
+
+### ✅ **Two Ways to Create Threads:**
+
+1. **Extending Thread class:**
+
+```java
+class MyThread extends Thread {
+    public void run() {
+        System.out.println("Running thread");
+    }
+}
+public class Main {
+    public static void main(String[] args) {
+        MyThread t1 = new MyThread();
+        t1.start(); // Calls run()
+    }
+}
+```
+
+2. **Implementing Runnable interface:**
+
+```java
+class MyRunnable implements Runnable {
+    public void run() {
+        System.out.println("Running via Runnable");
+    }
+}
+public class Main {
+    public static void main(String[] args) {
+        Thread t1 = new Thread(new MyRunnable());
+        t1.start();
+    }
+}
+```
+
+---
+
+### **16. File Handling**
+
+**Purpose:**
+Used to **read/write data from files**.
+
+---
+
+### ✅ **Writing to a File:**
+
+```java
+import java.io.*;
+
+public class Main {
+    public static void main(String[] args) {
+        try {
+            FileWriter fw = new FileWriter("file.txt");
+            fw.write("Hello File");
+            fw.close();
+            System.out.println("File written successfully.");
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+    }
+}
+```
+
+---
+
+### **What is the final keyword used for?**
+
+* Final variable: Constant // cannot be overridden and modified
+* Static : belongs to class rather than object
+
+
+* Abstract : Can only be used on abstract class and abstract method.. An abstract method belongs to an abstract class, and it does not have a body. The body is provided by the subclass.
+
+
+* Final method: Cannot be overridden
+
+* Abstract class: Cannot be used to create Object.
+* Final class: Cannot be extended/ cannot inherited from another class.
+
+---
+
+### **What is garbage collection?**
+
+Garbage collection is the automatic process of removing unused objects to free memory.
+
+---
+
+### **What is the static keyword?**
+
+`static` means the member belongs to the class, not the instance. Used for memory management.
+
+---
+
+### **What is Stream API in Java?**
+
+Stream API helps process collections in a functional style (e.g., filtering, mapping, and reducing data).
+There are two types of Operations in Streams:
+Intermediate Operations
+Terminal Operations
+
+Important Intermediate Operations
+
+1. map(): The map method is used to return a stream consisting of the results of applying the given function to the elements of this stream.
+Syntax: <R> Stream<R> map(Function<? super T, ? extends R> mapper)
+
+2. filter(): The filter method is used to select elements as per the Predicate passed as an argument.
+Syntax: Stream<T> filter(Predicate<? super T> predicate)
+
+3. sorted(): The sorted method is used to sort the stream.
+Syntax: Stream<T> sorted() Stream<T> sorted(Comparator<? super T> comparator)
+
+4. flatMap(): The flatMap operation in Java Streams is used to flatten a stream of collections into a single stream of elements.
+Syntax: <R> Stream<R> flatMap(Function<? super T, ? extends Stream<? extends R>> mapper)
+
+5. distinct(): Removes duplicate elements. It returns a stream consisting of the distinct elements (according to Object.equals(Object)).
+Syntax: Stream<T> distinct()
+
+6. peek(): Performs an action on each element without modifying the stream. It returns a stream consisting of the elements of this stream, additionally performing the provided action on each element as elements are consumed from the resulting stream.
+Syntax: Stream<T> peek(Consumer<? super T> action)
+
+
+---
+
+
+
+
+
+
+Packages: is used to group related classes. We use packages to avoid name conflicts, and to write a better maintainable code. Packages are divided into two categories:
+Built-in Packages (packages from the Java API)
+User-defined Packages (create your own packages)
+
+
+
+Interface:
+An interface is a completely "abstract class" that is used to group related methods with empty bodies:
+
+
+
+
+
+
+
+
+
+
+Array: Store multiple value in array.
+
+this keyword: this keyword in Java refers to the current object in a method or constructor. 
+Used for : Accessing class attribute
+
+
+Encapsulation
+The meaning of Encapsulation, is to make sure that "sensitive" data is hidden from users. To achieve this, you must:
+declare class variables/attributes as private
+provide public get and set methods to access and update the value of a private variable
+
+
+Multithreading is a Java feature that enables the concurrent execution of two or more parts of a program, maximizing CPU utilization. Each part of such a program is called a thread. So, threads are lightweight processes within a process.
+By Implementing the Runnable Interface
+We create a new class which implements java.lang.Runnable interface and define the run() method there. Then we instantiate a Thread object and call start() method on this object.
+ 
+The Thread object cannot be sharing among the different multiple threads.
+The object of Runnable interface can be shared among different threads.
+

@@ -1,0 +1,275 @@
+Computer Network and security:
+ 
+● Network : A network is a set of devices that are connected with a physical media link. In a network, two or more nodes are connected by a physical link or two or more networks are connected by one or more nodes. A network is a collection of devices connected to each other to allow the sharing of data.
+
+● Network Topology : Network topology specifies the layout of a computer network. It shows how devices and cables are connected to each other.
+
+  1) Star : Star topology is a network topology in which all the nodes are connected to a single device known as a central device.
+   - Star topology requires more cable compared to other topologies. Therefore, it is more robust as a failure in one cable will only disconnect a
+     specific computer connected to this cable.
+   - If the central device is damaged, then the whole network fails.
+   - Star topology is very easy to install, manage and troubleshoot. It is commonly used in office and home networks.
+
+  2) Ring :
+   - Ring topology is a network topology in which nodes are exactly connected to two or more nodes and thus, forming a single continuous path for the 
+     transmission.
+   - It does not need any central server to control the connectivity among the nodes.
+   - If the single node is damaged, then the whole network fails.
+   - Ring topology is very rarely used as it is expensive, difficult to install and manage.
+   - Examples of Ring topology are SONET network, SDH network, etc.
+
+  3) Bus :
+   - Bus topology is a network topology in which all the nodes are connected to a single cable known as a central cable or bus.
+   - It acts as a shared communication medium, i.e., if any device wants to send the data to other devices, then it will send the data over the bus which 
+     in turn sends the data to all the attached devices.
+   - Bus topology is useful for a small number of devices.
+   - As if the bus is damaged then the whole network fails.
+
+
+  4) Mesh:
+   - Mesh topology is a network topology in which all the nodes are individually connected to other nodes.
+   - It does not need any central switch or hub to control the connectivity among the nodes.
+   - Mesh topology is categorized into two parts:
+      Fully connected mesh topology: In this topology, all the nodes are connected to each other. 
+      Partially  connected mesh topology: In this topology, all the nodes are not connected to each other.
+
+  5) Tree :
+  - Tree topology is a combination of star and bus topology. It is also known as the expanded star topology.
+  - In tree topology, all the star networks are connected to a single bus.
+  - Ethernet protocol is used in this topology.
+  - In this, the whole network is divided into segments known as star networks which can be easily maintained. If one segment is damaged, 
+    there is no effect on other segments.
+  - Tree topology depends on the "main bus," and if it breaks, then the whole network gets damaged.
+
+  6) Hybrid :
+  - A hybrid topology is a combination of different topologies to form a resulting topology.
+  - If star topology is connected with another star topology, then it remains a star topology. If star topology is connected with different topology, then      
+    it becomes a Hybrid topology.
+
+● Different Types of Networks :
+- PAN (Personal Area Network): Its range limit is up to 10 meters. It is created for personal use. Generally,personal devices are connected to this network.   
+   For example computers, telephones, fax, printers, etc.
+- LAN (Local Area Network): It is used for a small geographical location like office, hospital, school, etc.
+- HAN (House Area Network): It is actually a LAN that is used within a house and used to connect homely devices like personal computers, phones, printers, 
+- CAN (Campus Area Network): It is a connection of devices within a campus area which links to other departments of the organization within the same campus.
+- MAN (Metropolitan Area Network): It is used to connect the devices which span to large cities like metropolitan cities over a wide geographical area.
+- WAN (Wide Area Network): It is used over a wide geographical location that may range to connect cities and countries.
+- GAN (Global Area Network): It uses satellites to connect devices over the global area.
+
+● VPN (Virtual Private Network) : VPN or the Virtual Private Network is a private WAN built on the internet. By using the VPN, a client can connect to the organization’s network remotely.
+
+● Advantages of VPN :
+1. VPN is used to connect offices in different geographical locations remotely and is cheaper when compared to WAN connections.
+2. VPN is used for secure transactions and confidential data transfer between multiple offices located in different geographical locations.
+3. VPN keeps an organization’s information secured against any potential threats or intrusions by using virtualization.
+4. VPN encrypts the internet traffic and disguises the online identity.
+
+Types of VPN
+● Access VPN: Access VPN is used to provide connectivity to remote mobile users and telecommuters. It serves as an alternative to dial-up connections or ISDN (Integrated Services Digital Network) connections. It is a low-cost solution and provides a wide range of connectivity.
+● Site-to-Site VPN: A Site-to-Site or Router-to-Router VPN is commonly used in large companies having branches in different locations to connect the network of one office to another in different locations. There are 2 sub-categories as mentioned below:
+● Intranet VPN: Intranet VPN is useful for connecting remote offices in different geographical locations using shared infrastructure (internet connectivity and servers) with the same accessibility policies as a private WAN (wide area network).
+● Extranet VPN: Extranet VPN uses shared infrastructure over an intranet, suppliers, customers, partners, and other entities and connects them using dedicated connections.
+
+IPv4 Address : An IP address is a 32-bit dynamic address of a node in the network. An IPv4 address has 4 octets of 8-bit each with each number with a value up to 255. IPv4 classes are differentiated based on the number of hosts it supports on the network. There are five types of IPv4 classes and are based on the first octet of IP addresses which are classified as Class A, B, C, D, or E.
+
+A- 0-127 Used for large network
+B- 128-191 Used for Medium size network
+C- 192-223 Used for LAN
+D- 224-239 Reserved for Multicasting
+E- 240-255 Study for R&D
+
+● OSI (Open System Interconnections) (Imp) : It is a network architecture model based on the ISO standards. It is called the OSI model as it deals with connecting the systems that are open for communication with other systems.
+
+Application Layer: Applications create the data.
+Presentation Layer: Data is formatted and encrypted.
+Session Layer: Connections are established and managed.
+Transport Layer: Data is broken into segments for reliable delivery.
+Network Layer : Segments are packaged into packets and routed.
+Data Link Layer: Packets are framed and sent to the next device.
+Physical Layer: Frames are converted into bits and transmitted physically.
+
+
+1) Physical Layer: The lowest layer of the OSI reference model is the physical layer. It is responsible for the actual physical connection between the devices. The physical layer contains information in the form of bits. It is responsible for transmitting individual bits from one node to the next. When receiving data, this layer will get the signal received and convert it into 0s and 1s and send them to the Data Link layer, which will put the frame back together.
+
+Functions of the Physical Layer
+Bit Synchronization: The physical layer provides the synchronization of the bits by providing a clock. This clock controls both sender and receiver thus providing synchronization at the bit level.
+Bit Rate Control: The Physical layer also defines the transmission rate i.e. the number of bits sent per second.
+Physical Topologies: Physical layer specifies how the different, devices/nodes are arranged in a network i.e. bus, star, or mesh topology.
+Transmission Mode: Physical layer also defines how the data flows between the two connected devices. The various transmission modes possible are Simplex, half-duplex and full-duplex.
+
+
+2) Data Link Layer (DLL) : The data link layer is responsible for the node-to-node delivery of the message. The main function of this layer is to make sure data transfer is error-free from one node to another, over the physical layer. When a packet arrives in a network, it is the responsibility of the DLL to transmit it to the Host using its MAC address .
+  The Data Link Layer is divided into two sublayers:
+    Logical Link Control (LLC)
+    Media Access Control (MAC)
+
+Functions of the Data Link Layer
+Framing: Framing is a function of the data link layer. It provides a way for a sender to transmit a set of bits that are meaningful to the receiver. This can be accomplished by attaching special bit patterns to the beginning and end of the frame.
+Physical Addressing: After creating frames, the Data link layer adds physical addresses ( MAC addresses ) of the sender and/or receiver in the header of each frame.
+Error Control: The data link layer provides the mechanism of error control in which it detects and retransmits damaged or lost frames.
+Flow Control: The data rate must be constant on both sides else the data may get corrupted thus, flow control coordinates the amount of data that can be sent before receiving an acknowledgment.
+Access Control: When a single communication channel is shared by multiple devices, the MAC sub-layer of the data link layer helps to determine which device has control over the channel at a given time.
+
+
+3) Network Layer : The network layer works for the transmission of data from one host to the other located in different networks. It also takes care of packet routing i.e. selection of the shortest path to transmit the packet, from the number of routes available. The sender & receiver’s IP address es are placed in the header by the network layer.
+
+Functions of the Network Layer
+Routing: The network layer protocols determine which route is suitable from source to destination. This function of the network layer is known as routing.
+Logical Addressing: To identify each device inter-network uniquely, the network layer defines an addressing scheme. The sender & receiver’s IP addresses are placed in the header by the network layer. Such an address distinguishes each device uniquely and universally
+
+
+4) Transport Layer : The transport layer provides services to the application layer and takes services from the network layer. The data in the transport layer is referred to as Segments . It is responsible for the end-to-end delivery of the complete message. The transport layer also provides the acknowledgment of the successful data transmission and re-transmits the data if an error is found.
+
+Functions of the Transport Layer
+Segmentation and Reassembly: This layer accepts the message from the (session) layer, and breaks the message into smaller units. Each of the segments produced has a header associated with it. The transport layer at the destination station reassembles the message.
+Service Point Addressing: To deliver the message to the correct process, the transport layer header includes a type of address called service point address or port address. Thus by specifying this address, the transport layer makes sure that the message is delivered to the correct process.
+
+
+5) Session Layer : This layer is responsible for the establishment of connection, maintenance of sessions, and authentication, and also ensures security.
+
+Functions of the Session Layer
+Session Establishment, Maintenance, and Termination: The layer allows the two processes to establish, use, and terminate a connection.
+Synchronization: This layer allows a process to add checkpoints that are considered synchronization points in the data. These synchronization points help to identify the error so that the data is re-synchronized properly, and ends of the messages are not cut prematurely and data loss is avoided.
+Dialog Controller: The session layer allows two systems to start communication with each other in half-duplex or full-duplex.
+
+
+6) Presentation Layer : The presentation layer is also called the Translation layer . The data from the application layer is extracted here and manipulated as per the required format to transmit over the network.
+
+Functions of the Presentation Layer
+Translation: For example, ASCII to EBCDIC .
+Encryption/ Decryption: Data encryption translates the data into another form or code. The encrypted data is known as the ciphertext and the decrypted data is known as plain text. A key value is used for encrypting as well as decrypting data.
+Compression: Reduces the number of bits that need to be transmitted on the network.
+
+
+7) Application Layer : At the very top of the OSI Reference Model stack of layers, we find the Application layer which is implemented by the network applications. These applications produce the data to be transferred over the network. This layer also serves as a window for the application services to access the network and for displaying the received information to the user.
+
+Functions of the Application Layer
+The main functions of the application layer are given below.
+
+Network Virtual Terminal(NVT): It allows a user to log on to a remote host.
+File Transfer Access and Management(FTAM): This application allows a user to access files in a remote host, retrieve files in a remote host, and manage or
+control files from a remote computer.
+Mail Services: Provide email service.
+Directory Services: This application provides distributed database sources and access for global information about various objects and services.
+
+
+● TCP/IP Reference Model : It is a compressed version of the OSI model with only 4 layers. It was developed by the US Department of Defence (DoD) in the 1860s. The name of this model is based on 2 standard protocols used i.e. TCP (Transmission Control Protocol) and IP (Internet Protocol).
+
+1. Network Access Layer
+It is a group of applications requiring network communications. This layer is responsible for generating the data and requesting connections. It acts on behalf of the sender and the Network Access layer on the behalf of the receiver
+
+2. Internet or Network Layer
+This layer parallels the functions of OSI’s Network layer. It defines the protocols which are responsible for the logical transmission of data over the entire network. 
+
+3. Transport Layer
+The TCP/IP transport layer protocols exchange data receipt acknowledgments and retransmit missing packets to ensure that packets arrive in order and without error. End-to-end communication is referred to as such. Transmission Control Protocol (TCP) and User Datagram Protocol are transport layer protocols at this level (UDP).
+
+4. Application Layer
+This layer is analogous to the transport layer of the OSI model. It is responsible for end-to-end communication and error-free delivery of data.
+
+
+● HTTP and HTTPS :
+- HTTP is the HyperText Transfer Protocol which defines the set of rules and standardson how the information can be transmitted on the World Wide Web (WWW). It helps the web browsers and web servers for communication. It is a ‘stateless protocol’ where each command is independent with respect to the previous command. HTTP is an application layer protocol built upon the TCP. It uses port 80 by default.
+
+- HTTPS is the HyperText Transfer Protocol Secure or Secure HTTP. It is an advanced and secured version of HTTP. On top of HTTP, SSL/TLS protocol is used to provide security. It enables secure transactions by encrypting the communication and also helps identify network servers securely. It uses port 443 by default.
+
+DNS (Imp) : DNS is an acronym that stands for Domain Name System. DNS is an internet which maps the domain names to their associated IP addresses. Without DNS, users must know the IP address of the web page that you wanted to access. the domain name system will translate the domain name into the IP address which can be easily interpreted by the computer.
+
+DNS Forwarder : A forwarder is used with a DNS server when it receives DNS queries that cannot be resolved quickly. So it forwards those requests to external DNS servers for resolution.
+
+SMTP Protocol : SMTP is the Simple Mail Transfer Protocol. SMTP sets the rule for communication between servers.
+
+● Difference Between TCP (Transmission Control Protocol) and UDP (User Datagram Protocol):
+1. TCP is a connection-oriented protocol, whereas UDP is a connectionless protocol. A key difference between TCP and UDP is speed, as TCP is comparatively slower than UDP. Overall, UDP is a much faster, simpler, and efficient protocol, however, retransmission of lost data packets is only possible with TCP. 
+2. TCP provides extensive error checking mechanisms. It is because it provides flow control and acknowledgment of data. UDP has only the basic error
+checking mechanism using checksums.
+
+
+A protocol is a set of rules which is used to govern all the aspects of information communication. The main elements of a protocol are:
+● Syntax: It specifies the structure or format of the data. It also specifies the order in which they are presented.
+● Semantics: It specifies the meaning of each section of bits.
+● Timing: Timing specifies two characteristics: When data should be sent and how fast it can be sent.
+
+
+
+Important Protocol:
+● DHCP: DHCP is the Dynamic Host Configuration Protocol. It is an application layer protocol used to auto-configure devices on IP networks enabling them to use the TCP and UDP-based protocols. The DHCP servers auto-assign the IPs and other network configurations to the devices individually which enables them to communicate over the IP network. It helps to get the subnet mask, IP address and helps to resolve the DNS. It uses port 67 by default.
+
+● FTP : FTP is a File Transfer Protocol. It is an application layer protocol used to transfer files and data reliably and efficiently between hosts. It can also be used to download files from remote servers to your computer. It uses port 27 by default.
+
+● ICMP : ICMP is the Internet Control Message Protocol. It is a network layer protocol used for error handling. It is mainly used by network devices like routers for diagnosing the network connection issues and crucial for error reporting and testing if the data is reaching the preferred destination in time. It uses port 7 by default.
+
+● ARP : ARP is Address Resolution Protocol. It is a network-level protocol used to convert the logical address i.e. IP address to the device's physical address i.e. MAC address.
+
+● RIP :RIP stands for Routing Information Protocol. It is accessed by the routers to send data from one network to another. RIP is a dynamic protocol which is used to find the best route from source to the destination over a network by using the hop count algorithm. 
+
+
+The main difference between MAC and IP address is that MAC Address is used to
+ensure the physical address of a computer. It uniquely identifies the devices on a
+network. While IP addresses are used to uniquely identify the connection of a network
+with that device taking part in a network.
+
+● Ipconfig and Ifconfig :
+1. Ipconfig : Internet Protocol Configuration, It is a command used in Microsoft operating systems to view and configure network interfaces
+2. Ifconfig : Interface Configuration, It is a command used in MAC, Linux, UNIX operating systems to view and configure network interfaces
+
+● Firewall : The firewall is a network security system that is used to monitor the incoming and outgoing traffic and blocks the same based on the firewall security policies. It acts as a wall between the internet (public network) and the networking devices (a private network). It is either a hardware device, software program, or a combination of both. It adds a layer of security to the network.
+
+
+Important Key Points
+
+1. What happens when you enter google.com in the web browser? (Most Imp)
+Steps :
+● Check the browser cache first if the content is fresh and present in the cache display thesame.
+● If not, the browser checks if the IP of the URL is present in the cache (browser and OS) if not then requests the OS to do a DNS lookup using UDP to get the corresponding IP address of the URL from the DNS server to establish a new TCP connection.
+● A new TCP connection is set between the browser and the server using three-way handshaking.
+● An HTTP request is sent to the server using the TCP connection.
+● The web servers running on the Servers handle the incoming HTTP request and send the HTTP response.
+● The browser processes the HTTP response sent by the server and may close the TCP connection or reuse the same for future requests.
+● If the response data is cacheable then browsers cache the same.
+● Browser decodes the response and renders the content.
+
+- Hub: Hub is a networking device which is used to transmit the signal to each port (except one port) to respond from which the signal was received. Hub is operated on a Physical layer. In this packet filtering is not available. It is of two types: Active Hub, Passive Hub.
+- Switch: Switch is a network device which is used to enable the connection establishment and connection termination on the basis of need. Switch is operated on the Data link layer. In this packet filtering is available. It is a type of full duplex transmission mode and it is also called an efficient bridge.
+
+3. A subnet is a network inside a network achieved by the process called subnetting which helps divide a network into subnets. It is used for getting a higher routing efficiency and enhances the security of the network. It reduces the time to extract the host address from the routing table.
+
+4. The reliability of a network can be measured by the following factors:
+● Downtime: The downtime is defined as the required time to recover.
+● Failure Frequency: It is the frequency when it fails to work the way it is intended.
+● Catastrophe: It indicates that the network has been attacked by some unexpected event such as fire, earthquake.
+
+5. There are mainly two criteria which make a network effective and efficient:
+● Performance : performance can be measured in many ways like transmit time and response time.
+● Reliability: reliability is measured by frequency of failure.
+● Robustness: robustness specifies the quality or condition of being strong and in good condition.
+● Security: It specifies how to protect data from unauthorized access and viruses.
+
+6. Node and Link : A network is a connection setup of two or more computers directly connected by some physical mediums like optical fiber or coaxial cable. This physical medium of connection is known as a link, and the computers that it is connected to are known as nodes.
+
+7. Gateway and router : A node that is connected to two or more networks is commonly known as a gateway. It is also known as a router. It is used to forward messages from one network to another. Both the gateway and router regulate the traffic in the network. Differences between gateway and router: A router sends the data between two similar networks while gateway sends the data between two dissimilar networks.
+
+8. NIC (Imp) : NIC stands for Network Interface Card. It is a peripheral card attached to the PC to connect to a network. Every NIC has its own MAC address that identifies the PC on the network. It provides a wireless connection to a local area network. NICs were mainly used in desktop computers.
+
+9. POP3 stands for Post Office Protocol version3. POP is responsible for accessing the mail service on a client machine. POP3 works on two models such as Delete mode and Keep mode.
+
+10. Private IP Address - There are three ranges of IP addresses that have been reserved for IP addresses. They are not valid for use on the internet. If you want to access the internet on these private IPs, you must use a proxy server or NAT server.
+
+Public IP Address - A public IP address is an address taken by the Internet Service Provider which facilitates communication on the internet.
+
+11. RAID ( Redundant Array of Inexpensive/Independent Disks): It is a method to provide Fault Tolerance by using multiple Hard Disc Drives.
+
+12. Netstat : It is a command line utility program. It gives useful information about the current TCP/IP setting of a connection.
+
+13. Ping : The "ping" is a utility program that allows you to check the connectivity between the network devices. You can ping devices using its IP address or name.
+
+14. The processes on each machine that communicate at a given layer are called peer-peer processes. (P2P).
+
+15. Unicasting: If the message is sent to a single node from the source then it is known as unicasting. This is commonly used in networks to establish a new connection.
+
+Anycasting: If the message is sent to any of the nodes from the source then it is known as anycasting. It is mainly used to get the content from any of the servers in the Content Delivery System.
+
+Multicasting: If the message is sent to a subset of nodes from the source then it is known as multicasting. Used to send the same data to multiple receivers.
+
+Broadcasting: If the message is sent to all the nodes in a network from a source then it is known as broadcasting. DHCP and ARP in the local network use broadcasting.
+

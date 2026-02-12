@@ -1,0 +1,110 @@
+✅ 1. Tell me about yourself. (Always asked!)
+
+🧠 Tip: Keep it 45–60 seconds. End with enthusiasm.
+
+✅ 2. What are your strengths?
+🔹 Example:
+
+"I’m a quick learner, detail-oriented, and I collaborate well in teams. I’ve shown this through my projects and hackathon participation."
+
+✅ 3. What is your biggest weakness?
+🔹 Be honest but positive.
+
+"I used to avoid asking for help and try solving everything myself. But now I actively seek guidance when needed, which has helped me improve faster."
+
+✅ 4. Why should we hire you?
+"Because I have the right foundation in full-stack development, strong DSA practice, and I’m committed to continuous learning. I also bring hands-on experience from multiple personal projects."
+
+✅ 5. Where do you see yourself in 3–5 years?
+"I see myself as a skilled software developer, contributing to large-scale projects and mentoring juniors, while constantly upskilling in new technologies."
+
+✅ 6. Why do you want to join Saksoft?
+✅ Do company research before answering. Example:
+
+"I’m interested in Saksoft because of its strong presence in digital transformation and the opportunity it offers to work on real-world enterprise solutions. I’m looking for a place where I can grow and contribute meaningfully."
+
+✅ 7. Describe a time when you worked in a team.
+"During the WebWizard Hackathon, I collaborated with a team to build a web app in limited time. I handled frontend tasks and also coordinated UI/UX discussions. We won the event because of strong teamwork and time management."
+
+✅ 8. Have you ever failed at something? What did you learn?
+"Yes, in a mini project we underestimated the time needed for testing, and the final demo had bugs. It taught me to plan buffer time for QA and always test thoroughly."
+
+✅ 9. Tell me about a time you solved a difficult problem.
+Use a DSA or project debugging example
+"While implementing user authentication in SmartFashion, I had an issue with JWT token expiry. I researched and added middleware to handle token refresh — it worked smoothly after that."
+
+✅ 10. How do you stay updated with technology?
+"I follow GitHub trending repos, tech blogs, LinkedIn posts, and I practice coding on LeetCode."
+
+✅ 11. What do you do in your free time? (Mention interests from resume)
+"I enjoy listening to music and reading historical books — it helps me stay creative and relaxed."
+
+✅ 12. Are you willing to relocate?
+✔️ Say yes, if you're open.
+
+"Yes, I’m open to relocation for a good opportunity."
+
+✅ 13. Are you open to learning new technologies outside your skillset?
+"Absolutely. I’m a fast learner and eager to work with any stack or tool that contributes to the project."
+
+✅ 14. What motivates you?
+"Solving real-world problems using technology and seeing users benefit from my work keeps me motivated."
+
+✅ 15. How do you handle feedback or criticism?
+"I welcome feedback because it helps me improve. During my projects, feedback helped me write better code and improve UI design."
+
+
+
+Project-Based Interview Questions (with Example Answers)
+✅ 1. Tell me about your UMINEX (e-commerce) project.
+🔹 Tip: Explain objective, tech stack, your role, challenges.
+
+Example Answer:
+
+"Uminex is an e-commerce web app for electronic products. I built it using React.js to create a modern and responsive UI. It includes product listings, cart features, and basic filters. My focus was on optimizing user experience and managing component state. I handled the full frontend flow, including routing and component structure."
+
+✅ 2. What challenges did you face during any project, and how did you overcome them?
+Example Answer (SmartFashion):
+
+"In SmartFashion, integrating secure checkout and admin product control was tricky. Initially, the backend wasn’t handling authentication properly. I researched JWT implementation with middleware in Express, added protected routes, and it worked well."
+
+✅ 3. How did you manage frontend-backend communication in your full-stack projects?
+"I used REST APIs built with Node.js and Express.js, and fetched data in React using Axios. I used async/await and error handling to ensure smooth communication and user feedback."
+
+✅ 4. Explain the folder structure and architecture of any one full-stack project.
+"In Restoran, I kept a modular structure:
+
+/client for React frontend
+
+/server for backend
+
+Used MVC pattern
+
+Frontend handled routes and views; backend handled APIs and database operations"
+
+✅ 5. How did you manage state in your React projects?
+"I used useState and useEffect for most local states. In larger components or where data was passed across components, I used Redux for better state management and scalability."
+
+✅ 6. Did you use any third-party libraries or tools?
+"Yes, I used Material UI for styling, Axios for API calls, React Router DOM for navigation, and bcrypt & JWT for authentication."
+
+✅ 7. How did you test your project?
+"I did manual testing by creating multiple user flows (like login, cart, order), and validated backend responses using Postman. I also handled edge cases like empty inputs, invalid logins, etc."
+
+✅ 8. Did you deploy any project? Where and how?
+"Yes, I deployed frontend on Netlify and backend on Render or Vercel. I also hosted MySQL database using Planetscale for testing. I used GitHub for version control and pushing updates."
+
+✅ 9. Which project are you most proud of and why?
+"Restoran is my favorite because it’s a complete full-stack app with real-time features, admin panel, and clean UI. It taught me how to integrate frontend-backend smoothly and manage users/admin flows."
+
+✅ 10. What improvements would you make to your current projects?
+"I would add unit testing, lazy loading, and pagination in product lists. I also want to explore using MongoDB in future versions for flexibility."
+
+✅ Bonus Technical Project Questions:
+“How did you structure your API endpoints?”
+
+“Explain one key feature in SmartFashion that was difficult to build.”
+
+“How did you handle form validation and errors?”
+
+“What makes your UI ‘responsive’ in UMINEX?”

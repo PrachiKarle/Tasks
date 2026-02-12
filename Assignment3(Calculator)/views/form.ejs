@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+  </head>
+  <body>
+    <h1>Basic Calculator Using Get Method</h1>
+    <hr />
+
+    <form id="calculator" method="get">
+
+      <label for="">Enter First Number</label>
+      <input type="text" name="no1" />
+      <br /><br />
+      <label for="">Enter second Number</label>
+      <input type="text" name="no2" />
+      <br /><br />
+
+      <button type="button" onclick="submitForm('/add')">Add</button>
+      <button type="button" onclick="submitForm('/sub')">Subtract</button>
+      <button type="button" onclick="submitForm('/mul')">Multiply</button>
+      <button type="button" onclick="submitForm('/div')">Divide</button>
+
+    </form>
+  </body>
+  
+  <script>
+    const submitForm=(url)=>{
+      var form= document.getElementById('calculator');
+      form.action=url;
+      form.submit();
+    }
+  </script>
+</html>

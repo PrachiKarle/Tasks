@@ -1,0 +1,93 @@
+Tell me about yourself?
+-> Thank you giving me this opportunity. My name is Prachi Karle. I'm recently completed my BE in computer Engineering at SCSMCOE college with 8.38 CGPA.  I am skilled in ReactJS and have a solid understanding of Node.js, Express.js, and MySQL, along with strong knowledge of C++ programming, OOPS concept and Data Structures and Algorithms. I continuosusly solve questions on platform like leetcode to improve my problem solving skill. 
+
+
+
+why do you want to work for our company?
+I want to work at Saksoft because I truly connect with your iCORE values—especially innovation and openness. I’m excited to contribute my skills in React.js, Node.js, and problem-solving in a culture that encourages learning, respect, and customer-focused solutions.
+Innovation Customer focus Openness Respect Enterprising
+
+
+Are you open to relocation or working in a hybrid model?
+Yes, I’m comfortable with both relocation and hybrid work models. I believe being flexible with work arrangements helps in better collaboration and learning, especially in the early stages of my career.
+
+
+
+what is your greatest strength?
+->I think My Biggest strength is I stay determined and keep working towards my goals and I am highly adaptable. I can quickly adjust to new situations and learn new skills.
+
+
+
+what is your greatest weakness?
+My weakness used to be overthinking small details, which sometimes slowed down my speed in the initial stages of a task. However, I’ve been working on improving this by prioritizing tasks and focusing more on overall goals to manage my time effectively.
+
+
+
+If you're comfortable with both relocating and flexible hours
+Yes, I’m absolutely comfortable with relocating and working flexible hours if needed. I’m more than willing to make those adjustments to support the team and ensure projects are delivered successfully.
+
+
+
+where did you see yourself after 5 years?
+->I don't know but I am sure that the experience and skill I gained in this company will definitely help me progress and get better position with each passing year.
+
+
+
+why should we hire you?
+-> I believe i am great fit for this role. I'm self motivated person and give my 100% to any task that is given to me Surely I will do the same for any project that is given to me in the company overall i believe i can contribute lot to organization with my skill and will.
+
+
+
+
+salary expectation?
+I would like to understand more about the role and responsibilities before discussing salary. May I ask what the budget for this position is?"
+
+
+
+how do you handle feedback and criticism?
+I see feedback and criticism as opportunities to grow. I handle them with a positive mindset, listen carefully without taking it personally, and use them to improve my skills and performance. I always appreciate constructive feedback because it helps me become better at what I do.
+
+
+
+
+What do you do in your free time?
+In my free time, I enjoy reading historical books or listening to music. It helps me stay creative and keeps my mind fresh, which ultimately improves my focus and problem-solving when I return to work.
+
+
+
+Describe a time when you worked on a team.
+During my final year, I worked on a team project called Restoran. I handled the frontend using React.js, while teammates managed the backend and database. We collaborated through regular meetings, used Git for version control, and supported each other throughout the process. It taught me the importance of teamwork and clear communication.
+
+
+
+
+Have you ever failed at something?
+Yes, during a coding competition, I failed to solve a problem due to poor time management. I spent too much time on one tricky question and couldn’t complete the easier ones.
+It taught me a valuable lesson about prioritization and time allocation, and since then, I’ve improved by practicing mock tests and learning to approach problems more strategically.
+
+
+
+why did you need job?/why do you want this job
+->I genuinely excited about this job because I already have skills and quality that needed for this job profile & I am sure this job will give me immense
+opportunity to utilize my skills and potential to fullest that ultimately give me lots of job satisfaction. so that I'm curious and excited to take this job.
+
+
+Do you have question?
+HR round:=>Can you describe company culture? is the R->reward & R->recognition is biannual or annual
+HM /process manger=>what are the project's that you're working on currently that I can help you with?
+
+
+
+what if I don't hire you? how do you feel?
+-> Ofcourse I feel bad but I will happy if you could share feedback with me so by the next time when I have interview I will prepare and work on my shortcoming.
+
+
+
+What are your salary expectation?
+As a freshers I don't have salary expectation I want to gain knowledge and work in a reputed company like yours However I Trust that company will provide me salary with a salary as per the company and market norms
+
+
+
+
+end interview 
+thank you so much for ur time and consideration i really look forward to hearing from u soon

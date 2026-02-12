@@ -1,0 +1,221 @@
+V8 JS engine:
+- V8 is the name of the JavaScript engine that powers Google Chrome. It's the thing that takes our JavaScript and executes it while browsing with Chrome.
+- V8 is the JavaScript engine i.e. it parses and executes JavaScript code. The DOM, and the other Web Platform APIs are provided by the browser. 
+
+Node JS: 
+- Node.js is an open source server environment
+- Node.js is free, Runtime environment
+- Node.js runs on various platforms (Windows, Linux, Unix, Mac OS X, etc.)
+- Node.js uses JavaScript on the server
+- In node js single thread can manage multiple connection. event driven architecture
+
+
+Nodejs Architecture: 
+- client -> request -> NodeJS server
+
+
+Versioning : 
+4.18.2 
+
+//1st part=4 (Major release Major and breaking update)
+//2nd part=18 (Recommended bug fix-security fix)->critical bug fix ->add features
+//3rd part=2 (Minor Fixes- Optional)
+
+@ install specific version
+^ update 2nd part and patch version
+~ change patch version
+
+Modules:
+-  A set of functions you want to include in your application. 
+-  Node has a set of built-in modules which you can use without any further installation.
+-  import module=>
+     require("filename");
+-  modules export=> 
+     when single- modules.export = name
+     when multiple- modules.export= {name1,name2}
+     Another way- exports.add=(a, b)=> a+b
+-  A package in Node.js contains all the files you need for a module.
+-  Modules are JavaScript libraries you can include in your project.
+
+
+Built In Module:
+ 
+1) OS Module: os module provides operating system-related utility methods and properties. freemem, homedir, hostname, etc.
+
+
+2) Path Module: path module provides utilities for working with file and directory paths.
+
+
+3) Common JS Module: CommonJS modules are the original way to package JavaScript code for Node.js.
+
+
+4) ECMAScript modules: are the official standard format to package JavaScript code for reuse. Modules are defined using a variety of import and export stmt.
+   update type="module" in package.json when used this module.
+
+
+
+5) fs Module: Reading and Writing the file in Node.js is done by using one of the coolest Node.js modules called fs module
+   - open-> open method is used to open file for reading, writing -> fs.open("filename","mode",fn)
+   - delete-> To delete a file with the File System module,  use the fs.unlink() method.
+   - update-> The fs.writeFile() method replaces the specified file and content. 
+         The fs.appendFile() method appends the specified content at the end of the specified file.
+   - create-> fs.appendFile(), fs.open(), fs.writeFile(). 
+   - rename-> To rename a file with the File System module,  use the fs.rename() method.
+
+
+
+6) Events: Node.js has a built-in module, called "Events", where we can create-, fire-, and listen for- our own events. 
+   - Process : i) EventEmitter module ii)class which extends EventEmitter and its object iii)obj name use
+
+  - eventEmitter.on():  When a listener is registered using the eventEmitter.on() method, that listener is invoked every time the named event is emitted.
+
+  - eventEmitter.once(): it is possible to register a listener that is called at most once for a particular event.
+    Once the event is emitted, the listener is unregistered and then called.
+
+  - emitter.prependOnceListener(eventName, listener): Adds a one-time listener function for the event named event Name to the  beginning of the listeners 
+    array. The next time eventName is triggered, this listener is removed, and then invoked.
+
+  - emitter.removeListener(eventName, listener): Removes the specified listener from the listener array for the event named 
+event Name.
+
+  - emitter.removeAllListeners([eventName]): Removes all listeners, or those of the specified event Name.
+
+  - myEmitter.emit('error',new Error('Whoops!')): 
+
+  - events.listenerCount(emitter, eventName): A class method that returns the number of listeners for the given event Name registered on the given emitter.
+
+
+
+7) URL Module: URL module provides two APIs for working with URLs. The URL module splits up a web address into readable parts.
+   -  parse-> Parse an address with the url.parse() method, and it will return a URL object with each part of the address as properties
+
+
+
+8) HTTP Module: Node.js has a built-in module called HTTP, which allows Node.js to transfer data over the Hyper Text Transfer Protocol (HTTP).
+   - createServer: The HTTP module can create an HTTP server that listens to server ports and gives a response back to the client.
+   - setHeader(): What type of content server send.
+   - servername.listen(8080,fn) => the server object listens on port 8080. fn used if code run successfully then for knowing that.
+   - statusCode: Indicate whether a specific HTTP request has been successfully completed.
+     ///// 1xx: Information, 2xx: Successful, 3xx: Redirection, 4xx: Client Error, 5xx: Server Error
+   - writeHead(): The first argument of the res.writeHead()  method is the status code, 200 means that all is OK, the second argument is an object 
+     containing the response headers.
+   - req.headers=> extra info abt req
+   
+
+
+-HTTP Methods
+     - GET-> When u want to get some data from browser. when we type any url in browser then get request send. By default browser send get request. 
+     - POST-> When u want to send and mutate some data in browser. Send user data to server. 
+     - PUT-> When we want to put something on server like upload file, images.
+     - Patch-> When we want to update data. 
+     - Delete-> 
+
+Nodemon- npm i -g nodemon. Used for err because we error occurred then server crashed.
+
+
+
+--- Express: Fast, unopinionated, minimalist web framework for Node.js. Express.js is a web application framework that simplifies building web servers and APIs.
+A web framework for Node.js that helps build web and mobile applications. Express.js is written in JavaScript and is hosted within the Node.js runtime environment. It's known for being minimal, flexible, and fast. Express.js is a popular choice for building fintech applications, which are computer programs that support banking and financial services.
+
+- install : npm install express --save
+
+--- RESTful API, or Representational State Transfer API, is a type of application programming interface (API) that allows two computer systems to exchange information over the internet. RESTful APIs are one of the most popular types of APIs, especially for web services.
+
+- Thunder Client is a Visual Studio Code (VS Code) extension that helps with API testing.
+Postman is an API platform that helps you build, use, test, and document APIs.
+
+
+--- Middleware functions are functions that have access to the request object (req), the response object (res). An Express application is essentially a series of middleware function calls. The next middleware function in the application’s request-response cycle. 
+
+Middleware functions can perform the following tasks:
+- Execute any code.
+- Make changes to the request and the response objects.
+- End the request-response cycle.
+- Call the next middleware function in the stack.
+
+
+
+1) Application level Middleware:
+Bind application-level middleware to an instance of the app object by using the app.use() and app.METHOD() functions, where METHOD is the HTTP method of the request that the middleware function handles (such as GET, PUT, or POST) in lowercase.
+--- eg:
+
+app.use((req, res, next) => {
+  console.log('Time:', Date.now())
+  next()
+})
+
+
+2) Router-level middleware: 
+Router-level middleware works in the same way as application-level middleware, except it is bound to an instance of express.Router().
+--- eg:
+
+const router = express.Router()
+router.use((req, res, next) => {
+  console.log('Time:', Date.now())
+  next()
+})
+
+
+3) Error-handling middleware:
+Define error-handling middleware functions in the same way as other middleware functions, except with four arguments instead of three, specifically with the signature (err, req, res, next).
+--- eg:
+
+app.use((err, req, res, next) => {
+  console.error(err.stack)
+  res.status(500).send('Something broke!')
+})
+
+
+4) Built-in middleware
+Starting with version 4.x, Express no longer depends on Connect. The middleware functions that were previously included with Express are now in separate modules; see the list of middleware functions.
+Express has the following built-in middleware functions:
+- express.static serves static assets such as HTML files, images, and so on.
+- express.json parses incoming requests with JSON payloads. NOTE: Available with Express 4.16.0+
+- express.urlencoded parses incoming requests with URL-encoded payloads. NOTE: Available with Express 4.16.0+
+
+
+5) Third-party middleware
+Use third-party middleware to add functionality to Express apps.
+Install the Node.js module for the required functionality, then load it in your app at the application level or at the router level.
+The following example illustrates installing and loading the cookie-parsing middleware function cookie-parser.
+$ npm install cookie-parser
+const express = require('express')
+const app = express()
+const cookieParser = require('cookie-parser')
+// load the cookie-parsing middleware
+app.use(cookieParser())
+
+
+Headers: HTTP headers are an imp part of api request and response as they represent the meta data associated with api req and res. 
+Header carry information for req and res body.
+
+res.setHeader('X-name','val') -- always add x to custom headers.
+req.headers
+
+user agent :is which application that we used to create application.
+
+Built in headers:
+Headers(): Creates a new Headers object.
+Headers.append(): Appends a new value onto an existing header inside a Headers object, or adds the header if it does not already exist.
+Headers.delete(): Deletes header from header object.
+Headers.entries(): go through all key val pairs.
+Headers.forEach(): Executes a provided function once for each key/value pair in this Headers object.
+Headers.get(): Returns a String sequence of all the values of a header within a Headers object with a given name.
+Headers.getSetCookie(): Returns an array containing the values of all Set-Cookie headers associated with a response.
+Headers.has(): Returns a boolean stating whether a Headers object contains a certain header.
+Headers.keys(): Returns an iterator allowing you to go through all keys of the key/value pairs contained in this object.
+Headers.set(): Sets a new value for an existing header inside a Headers object, or adds the header if it does not already exist.
+Headers.values(): Returns an iterator allowing you to go through all values of the key/value pairs contained in this object.
+
+
+MongoDB: No SQL document based database. strong support for aggregation pipes, Works on BSON format. Best Node JS Application.
+
+Commands: i)show dbs ii)use db_name iii)show collections iv) db.coll_name.find({}) v)db.coll.insert()
+
+Connect with node ->check using mongosh
+- npm i mongoose
+- require mongoose in index
+
+Schema - define structure - Create Model -use this schema we do curd operations
+
+
